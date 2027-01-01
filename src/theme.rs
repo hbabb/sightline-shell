@@ -1,3 +1,6 @@
+pub mod loader;
+pub mod palette;
+
 use crabshell::prelude::*;
 
 // TODO: Implement configurable themes
