@@ -8,4 +8,17 @@ vim.lsp.config("nixd", {
 	settings = lsp_settings,
 })
 
-vim.lsp.enable({ "nixd", "rust_analyzer" })
+-- Activate Rustaceanvim
+vim.g.rustaceanvim_project = vim.uv.cwd()
+
+vim.lsp.config("rust-analyzer", {
+	settings = {
+		["rust-analyzer"] = {
+			cargo = {
+				allFeatures = true,
+			},
+		},
+	},
+})
+
+vim.lsp.enable({ "nixd" })

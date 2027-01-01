@@ -1,3 +1,8 @@
+mod bar;
+mod theme;
+
+use crabshell::prelude::*;
+
 fn main() {
-    println!("Hello, world!");
+    crabshell::run(|cx| cx.per_output(bar::build));
 }
