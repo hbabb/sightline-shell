@@ -5,3 +5,5 @@ edition = "2024"
 
 [dependencies]
 crabshell = "1.4.0"
+serde = { version = "1.0.230", features = ["derive"] }
+toml = "1.2.3"
